@@ -1,0 +1,14 @@
+body {
+  margin: 0;
+  background: #d6d6d6;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.app {
+  text-align: center;
+  padding-top: 30px;
+}
+
+h1 {
+  color: #333;
+}

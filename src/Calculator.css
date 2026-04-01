@@ -1,0 +1,70 @@
+.calculator {
+  background: #bfbfbf;
+  width: 340px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: inset -4px -4px 8px #ffffff,
+              inset 4px 4px 8px #999;
+}
+
+/* Display */
+input {
+  width: 100%;
+  height: 60px;
+  border: none;
+  outline: none;
+  border-radius: 10px;
+  margin-bottom: 15px;
+  font-size: 22px;
+  text-align: right;
+  padding: 10px;
+  background: #e6e6e6;
+  box-shadow: inset 2px 2px 5px #aaa;
+}
+
+/* Grid */
+.buttons {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+}
+
+/* Buttons */
+button {
+  height: 50px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  background: #d9d9d9;
+  box-shadow: 2px 2px 5px #999, -2px -2px 5px #fff;
+  transition: 0.1s;
+}
+
+button:active {
+  box-shadow: inset 2px 2px 5px #999;
+}
+
+/* Operators */
+.operator {
+  background: #a6a6a6;
+}
+
+/* Controls */
+.control {
+  background: #8c8c8c;
+  color: white;
+}
+
+/* Equals */
+.equals {
+  background: #666;
+  color: white;
+  grid-column: span 2;
+}
+
+/* Zero */
+.zero {
+  grid-column: span 2;
+}
